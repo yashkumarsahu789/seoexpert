@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-10-23T07:46:16.637Z",
+  "updated_at": "2026-11-14T09:10:17.843Z",
   "source": "daily-automation",
   "pages": [
+    {
+      "slug": "online-calculator-tape",
+      "keyword": "online calculator tape",
+      "page_type": "tool",
+      "route": "/p/online-calculator-tape",
+      "public_url": "https://shop.LifeSolveNow.com/pages/online-calculator-tape"
+    },
     {
       "slug": "online-calculator-for-free",
       "keyword": "online calculator for free",
