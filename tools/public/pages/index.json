@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-11-14T09:10:17.843Z",
+  "updated_at": "2026-12-31T09:39:38.708Z",
   "source": "daily-automation",
   "pages": [
+    {
+      "slug": "online-calculator-payroll",
+      "keyword": "online calculator payroll",
+      "page_type": "tool",
+      "route": "/p/online-calculator-payroll",
+      "public_url": "https://shop.LifeSolveNow.com/pages/online-calculator-payroll"
+    },
     {
       "slug": "online-calculator-tape",
       "keyword": "online calculator tape",
